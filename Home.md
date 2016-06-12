@@ -12,4 +12,4 @@ All code present in these pages is subjected to rights as detailed in the **[Lic
 
 * [Convert smap data to BED](https://github.com/BITS-VIB/bionano-tools/blob/master/smap2bed.pl_example.rmd) for further processing with common BED tools.
 
-* [Convert xmap data to BED12](https://github.com/BITS-VIB/bionano-tools/blob/master/xmap2bed12.pl_example.rmd)for further processing with common BED tools.
+* [Convert xmap data to BED12](https://github.com/BITS-VIB/bionano-tools/blob/master/xmap2bed12.pl_example.rmd) for further processing with common BED tools.

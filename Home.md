@@ -1,0 +1,7 @@
+<a href="https://www.bits.vib.be" target="_blank"><img src="http://www.vib.be/VIBMediaLibrary/Logos/Service_facilities/BITS_website.jpg"</a>&nbsp;-&nbsp;<a href="https://www.bits.vib.be" target="_blank"><img src="http://www.nucleomics.be/wp-content/uploads/logo_nucleomics_core_208_61_transparant_bigLetters.png"</a>
+
+Welcome to the bionano-tools wiki!
+
+These pages introduce the use of code stored in the linked pages. Please report any shortcoming or error so that I improve the content.
+
+All code present in these pages is subjected to rights as detailed in <https://github.com/BITS-VIB/bionano-tools/blob/master/LICENSE.md>

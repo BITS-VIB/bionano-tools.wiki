@@ -8,7 +8,7 @@ All code present in these pages is subjected to rights as detailed in the **[Lic
 
 # Examples and white papers
 
-* [Compute label density across fasta records](https://github.com/BITS-VIB/bionano-tools/blob/master/labeldensity.pl_example.rmd) and generate tracks for visualization in **(https://www.broadinstitute.org/igv/)[IGV]**.
+* [Compute label density across fasta records](https://github.com/BITS-VIB/bionano-tools/blob/master/labeldensity.pl_example.rmd) and generate tracks for visualization in **[IGV](https://www.broadinstitute.org/igv/)**.
 
 * [Convert smap data to BED](https://github.com/BITS-VIB/bionano-tools/blob/master/smap2bed.pl_example.rmd) for further processing with common BED tools.
 

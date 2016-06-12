@@ -5,3 +5,5 @@
 This wiki introduces the use of code stored in the linked pages. Please report any shortcoming or error so that I can improve the content.
 
 All code present in these pages is subjected to rights as detailed in the **[License page](https://github.com/BITS-VIB/bionano-tools/blob/master/LICENSE.md)**
+
+* [Compute label density across fasta records](https://github.com/BITS-VIB/bionano-tools/blob/master/labeldensity.pl_example.rmd)

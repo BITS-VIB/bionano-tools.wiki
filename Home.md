@@ -1,4 +1,4 @@
-<a href="https://www.bits.vib.be" target="_blank"><img src="http://www.vib.be/VIBMediaLibrary/Logos/Service_facilities/BITS_website.jpg"</a>&nbsp;-&nbsp;<a href="https://www.bits.vib.be" target="_blank"><img src="http://www.nucleomics.be/wp-content/uploads/logo_nucleomics_core_208_61_transparant_bigLetters.png"</a>
+<a href="https://www.bits.vib.be" target="_blank"><img src="http://www.nucleomics.be/wp-content/uploads/logo_nucleomics_core_208_61_transparant_bigLetters.png"</a>&nbsp;-&nbsp;<a href="https://www.bits.vib.be" target="_blank"><img src="http://www.vib.be/VIBMediaLibrary/Logos/Service_facilities/BITS_website.jpg"</a>
 
 This wiki introduces the use of code stored in the linked pages. Please report any shortcoming or error so that I can improve the content.
 

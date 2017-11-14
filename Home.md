@@ -1,5 +1,5 @@
 [(Nucleomics-VIB)](https://github.com/Nucleomics-VIB)
-![bionano-tools](../../pictures/Irys_icon.png) - BioNano-Tools
+![bionano-tools](../pictures/Irys_icon.png) - BioNano-Tools
 
 This wiki introduces the use of code stored in the linked pages. Please report any shortcoming or error so that I can improve the content.
 
